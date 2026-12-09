@@ -1,0 +1,24 @@
+{
+  "APBC": {
+    "samples": 64,
+    "U": 8,
+    "spin_up": 5,
+    "spin_down": 5,
+    "level": 3,
+    "maximal_absolute_error": 1.9539925233402755e-14,
+    "seam_hops_evaluated": 253,
+    "maximum_test_matrix_condition": 15,
+    "validation": "canonical 24-orbital ladder operators, direct AGP/Jastrow/RBM amplitudes"
+  },
+  "OBC": {
+    "samples": 64,
+    "U": 8,
+    "spin_up": 5,
+    "spin_down": 5,
+    "level": 3,
+    "maximal_absolute_error": 2.930988785010413e-14,
+    "seam_hops_evaluated": 0,
+    "maximum_test_matrix_condition": 15,
+    "validation": "canonical 24-orbital ladder operators, direct AGP/Jastrow/RBM amplitudes"
+  }
+}

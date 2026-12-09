@@ -1,0 +1,26 @@
+{
+  "16_L2_A_OBC": {
+    "configurations": 24,
+    "x_cyclic_shift": 19.044313163808653,
+    "y_cyclic_shift": 5.684341886080802e-14,
+    "x_reflection": 4.263256414560601e-14
+  },
+  "16_L2_A_PBC": {
+    "configurations": 24,
+    "x_cyclic_shift": 5.684341886080802e-14,
+    "y_cyclic_shift": 5.684341886080802e-14,
+    "x_reflection": 5.684341886080802e-14
+  },
+  "16_L3_A_OBC": {
+    "configurations": 24,
+    "x_cyclic_shift": 23.68589361482023,
+    "y_cyclic_shift": 2.842170943040401e-14,
+    "x_reflection": 2.842170943040401e-14
+  },
+  "16_L3_A_PBC": {
+    "configurations": 24,
+    "x_cyclic_shift": 1.1368683772161603e-13,
+    "y_cyclic_shift": 8.526512829121202e-14,
+    "x_reflection": 8.526512829121202e-14
+  }
+}

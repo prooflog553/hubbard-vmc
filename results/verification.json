@@ -1,0 +1,464 @@
+{
+  "3_L1_A": {
+    "theta_sha256": "225ee454c16804ec8e413ccd332f9f2212e7b0178fd68b7c3eb9076be1310943",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 1.4210854715202004e-14,
+    "stages": [
+      0,
+      200,
+      420
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "u": {
+        "changed": 60,
+        "total": 60
+      },
+      "d": {
+        "changed": 60,
+        "total": 60
+      }
+    }
+  },
+  "3_L2_A": {
+    "theta_sha256": "0cbdb2dae29acbb1ad332c86f182814fca82ec2a5ebb31ea92bf62c4e3dc4a6e",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 8.881784197001252e-14,
+    "stages": [
+      0,
+      200,
+      420
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 144,
+        "total": 144
+      },
+      "v": {
+        "changed": 4,
+        "total": 4
+      },
+      "w": {
+        "changed": 4,
+        "total": 4
+      }
+    }
+  },
+  "3_L3_A": {
+    "theta_sha256": "c4c06bc3cda95b5eb3435c957ed926a9b174705cc3466e8f6b194eb33b3c32ae",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 8.171241461241152e-14,
+    "stages": [
+      0,
+      200,
+      420
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 144,
+        "total": 144
+      },
+      "v": {
+        "changed": 4,
+        "total": 4
+      },
+      "w": {
+        "changed": 4,
+        "total": 4
+      },
+      "b": {
+        "changed": 4,
+        "total": 4
+      },
+      "W": {
+        "changed": 96,
+        "total": 96
+      }
+    }
+  },
+  "8_L1_A": {
+    "theta_sha256": "dcf7e3d5cd93cf525f3f707ad50f370269438a70878ea0bb202d98d6561bec9a",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 1.4210854715202004e-14,
+    "stages": [
+      0,
+      200,
+      420
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "u": {
+        "changed": 448,
+        "total": 448
+      },
+      "d": {
+        "changed": 448,
+        "total": 448
+      }
+    }
+  },
+  "8_L2_A": {
+    "theta_sha256": "e4dc6d2b1610023e8873ad5753740840e3f252870fcc4f3b6bd1dd9a2fb3ab66",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 4.583000645652646e-11,
+    "stages": [
+      0,
+      200,
+      340
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 1024,
+        "total": 1024
+      },
+      "v": {
+        "changed": 11,
+        "total": 11
+      },
+      "w": {
+        "changed": 11,
+        "total": 11
+      }
+    }
+  },
+  "8_L3_A": {
+    "theta_sha256": "2cdcfc15016b57ec41b6beadd63cf9ffcd60a148f0fc42850328430fb79ca1a3",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 5.755396159656812e-13,
+    "stages": [
+      0,
+      200,
+      320
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 1024,
+        "total": 1024
+      },
+      "v": {
+        "changed": 11,
+        "total": 11
+      },
+      "w": {
+        "changed": 11,
+        "total": 11
+      },
+      "b": {
+        "changed": 4,
+        "total": 4
+      },
+      "W": {
+        "changed": 256,
+        "total": 256
+      }
+    }
+  },
+  "16_L1_A": {
+    "theta_sha256": "c3107466a266d95e45ef945bc2d93798e90272e54f4564b2af7f16aa3bc4254f",
+    "epoch": 680,
+    "frozen_shape": [
+      40,
+      1024
+    ],
+    "max_abs_energy_recompute": 2.1316282072803006e-14,
+    "stages": [
+      0,
+      200,
+      420
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "u": {
+        "changed": 1792,
+        "total": 1792
+      },
+      "d": {
+        "changed": 1792,
+        "total": 1792
+      }
+    }
+  },
+  "16_L2_A": {
+    "theta_sha256": "b9bf2ca0fb9b5018e0172bdf53bebe806f4b7d838881e3ee4e6d6815546565ff",
+    "epoch": 1600,
+    "frozen_shape": [
+      48,
+      4096
+    ],
+    "max_abs_energy_recompute": 1.7486456727056066e-11,
+    "stages": [
+      0,
+      200,
+      420,
+      680,
+      1000,
+      1180
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 4096,
+        "total": 4096
+      },
+      "v": {
+        "changed": 44,
+        "total": 44
+      },
+      "w": {
+        "changed": 44,
+        "total": 44
+      }
+    }
+  },
+  "16_L2_B": {
+    "theta_sha256": "4f78bc45dc9fd214461b120a6fa144c6118c3bf1f865730e4837cb3ea0f52140",
+    "epoch": 1600,
+    "frozen_shape": [
+      48,
+      4096
+    ],
+    "max_abs_energy_recompute": 2.6574298317427747e-12,
+    "stages": [
+      0,
+      200,
+      420,
+      680,
+      1000,
+      1180
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 4096,
+        "total": 4096
+      },
+      "v": {
+        "changed": 44,
+        "total": 44
+      },
+      "w": {
+        "changed": 44,
+        "total": 44
+      }
+    }
+  },
+  "16_L2_C": {
+    "theta_sha256": "27fdcdb6e76a12f20250df8c88c2848e943d3d833485a44fc4e43be6b67e6c5f",
+    "epoch": 1600,
+    "frozen_shape": [
+      48,
+      4096
+    ],
+    "max_abs_energy_recompute": 5.236699962551938e-12,
+    "stages": [
+      0,
+      200,
+      420,
+      680,
+      1000,
+      1180
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 4096,
+        "total": 4096
+      },
+      "v": {
+        "changed": 44,
+        "total": 44
+      },
+      "w": {
+        "changed": 44,
+        "total": 44
+      }
+    }
+  },
+  "16_L3_A": {
+    "theta_sha256": "e450ac64e0def147d70ea229e65373abb3a155c3d74c8a0f4ac7f861f94cec5d",
+    "epoch": 1600,
+    "frozen_shape": [
+      48,
+      4096
+    ],
+    "max_abs_energy_recompute": 4.710898338089464e-12,
+    "stages": [
+      0,
+      200,
+      420,
+      680,
+      1000,
+      1180
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 4096,
+        "total": 4096
+      },
+      "v": {
+        "changed": 44,
+        "total": 44
+      },
+      "w": {
+        "changed": 44,
+        "total": 44
+      },
+      "b": {
+        "changed": 4,
+        "total": 4
+      },
+      "W": {
+        "changed": 512,
+        "total": 512
+      }
+    }
+  },
+  "16_L3_B": {
+    "theta_sha256": "5576b0042113aa11be279f00f1710dcc482771dfab5aabc49b87bf5be3531f1b",
+    "epoch": 1600,
+    "frozen_shape": [
+      48,
+      4096
+    ],
+    "max_abs_energy_recompute": 4.170885858911788e-12,
+    "stages": [
+      0,
+      200,
+      420,
+      680,
+      1000,
+      1180
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 4096,
+        "total": 4096
+      },
+      "v": {
+        "changed": 44,
+        "total": 44
+      },
+      "w": {
+        "changed": 44,
+        "total": 44
+      },
+      "b": {
+        "changed": 4,
+        "total": 4
+      },
+      "W": {
+        "changed": 512,
+        "total": 512
+      }
+    }
+  },
+  "16_L3_C": {
+    "theta_sha256": "c2a87a8e5f5f58f819ba51604ca5ec18946529063b60069bdee3d7990ed6075b",
+    "epoch": 1600,
+    "frozen_shape": [
+      48,
+      4096
+    ],
+    "max_abs_energy_recompute": 1.0373923942097463e-12,
+    "stages": [
+      0,
+      200,
+      420,
+      680,
+      1000,
+      1180
+    ],
+    "changed_parameters_by_group": {
+      "g": {
+        "changed": 1,
+        "total": 1
+      },
+      "f": {
+        "changed": 4096,
+        "total": 4096
+      },
+      "v": {
+        "changed": 44,
+        "total": 44
+      },
+      "w": {
+        "changed": 44,
+        "total": 44
+      },
+      "b": {
+        "changed": 4,
+        "total": 4
+      },
+      "W": {
+        "changed": 512,
+        "total": 512
+      }
+    }
+  }
+}

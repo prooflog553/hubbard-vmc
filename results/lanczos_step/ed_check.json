@@ -1,0 +1,60 @@
+{
+  "dense": {
+    "nonzero_parent_configurations": 627264,
+    "D_ratio_error": 1.4210854715202004e-14,
+    "D2_ratio_error": 1.0658141036401503e-12,
+    "exact_zero_virtual_hops": 0
+  },
+  "with_nodes": {
+    "nonzero_parent_configurations": 792,
+    "D_ratio_error": 7.105427357601002e-15,
+    "D2_ratio_error": 4.547473508864641e-13,
+    "exact_zero_virtual_hops": 2548,
+    "probed_exact_zeros": 44,
+    "largest_relative_correction_error": 1.40989650510015e-15,
+    "missing_fraction_D2_D3_D4": [
+      0.04784956705592663,
+      0.07723646555010515,
+      0.12499822190212168
+    ],
+    "probability_normalization": 1.0
+  },
+  "actual_3x4_L3": {
+    "epoch": 680,
+    "alpha": -0.08796642705722078,
+    "energy_per_site": [
+      -0.868305842881408,
+      -0.8845533312608578,
+      -0.8899282671888179
+    ],
+    "variance_per_site2": [
+      0.020483595305196042,
+      0.006033497020318688,
+      0.0033601017822897736
+    ],
+    "ed_energy_per_site": -0.8971149258760799,
+    "intercept": -0.8930443030290841,
+    "intercept_minus_ed": 0.004070622846995775,
+    "pair_intercept": -0.8966838458381418,
+    "max_abs_D2_error": 1.850963826655061e-12,
+    "zero_virtual_hops": 0
+  },
+  "frozen_series": {
+    "8": {
+      "chain_frames": [
+        32,
+        256
+      ],
+      "frozen_parent_and_frames_match": true,
+      "reconstructed_moments_and_bootstrap_match": true
+    },
+    "16": {
+      "chain_frames": [
+        32,
+        256
+      ],
+      "frozen_parent_and_frames_match": true,
+      "reconstructed_moments_and_bootstrap_match": true
+    }
+  }
+}

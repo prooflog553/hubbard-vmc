@@ -1,0 +1,17 @@
+{
+  "basis_states": 627264,
+  "nonzero_amplitudes": 627264,
+  "signs_tested": true,
+  "g": 0.29,
+  "hopping": 1.0,
+  "U": 8.0,
+  "min_abs_amplitude": 5.831198518964208e-08,
+  "max_abs_local_energy_error": 2.0872192862952943e-13,
+  "rms_local_energy_error": 1.195387254723197e-14,
+  "rayleigh_energy": 7.1649737227643175,
+  "weighted_local_energy": 7.1649737227643175,
+  "absolute_expectation_error": 0.0,
+  "absolute_second_moment_error": 0.0,
+  "local_energy_reference": "sequential operators, separate sparse spin sectors",
+  "tested_estimator": "Wave.state(...).energy()"
+}
